@@ -1,0 +1,462 @@
+distributor,period_raw,artist,track_title,isrc,store,country,streams,currency,royalty_amount,reporting_date,fx_rate,royalty_usd,failure_reason
+DistroKid,03/05/2026,Aarav Mehta,Midnight Echoes,INVALID123,YouTube Music,AU,24011,USD,85.9839,2026-03-05,1.0,85.9839,Malformed ISRC
+DistroKid,07/25/2026,Elena Novak,Paper Planes,INVALID123,YouTube Music,CA,1151,USD,4.798,2026-07-25,1.0,4.798,Malformed ISRC
+DistroKid,2026-13-45,Elena Novak,Paper Planes,DEUM72600205,Amazon,GB,1998,USD,6.4125,,1.0,6.4125,Invalid reporting date
+DistroKid,01/31/2026,Elena Novak,Paper Planes,INVALID123,Spotify,IN,335,USD,0.9784,2026-01-31,1.0,0.9784,Malformed ISRC
+DistroKid,2026-13-45,Sofia Rossi,Golden Hour,ITB002600673,Amazon,IN,8062,USD,33.3271,,1.0,33.3271,Invalid reporting date
+DistroKid,01/28/2026,Priya Nair,Monsoon Drive,INVALID123,YouTube Music,GB,13979,USD,48.9108,2026-01-28,1.0,48.9108,Malformed ISRC
+DistroKid,09/29/2026,Aarav Mehta,Midnight Echoes,USAT22600001,Spotify,DE,19242,USD,-69.474,2026-09-29,1.0,-69.474,Zero or negative royalty payout
+DistroKid,10/16/2026,Aarav Mehta,Midnight Echoes,INVALID123,Apple Music,GB,15117,USD,58.2907,2026-10-16,1.0,58.2907,Malformed ISRC
+DistroKid,05/22/2026,Maya Lin,Neon Skyline,,Apple Music,US,20884,USD,73.5133,2026-05-22,1.0,73.5133,Missing ISRC
+DistroKid,04/01/2026,Elena Novak,Paper Planes,,YouTube Music,AU,5424,USD,24.1886,2026-04-01,1.0,24.1886,Missing ISRC
+DistroKid,04/27/2026,Priya Nair,Monsoon Drive,,Apple Music,IN,10100,USD,42.3686,2026-04-27,1.0,42.3686,Missing ISRC
+DistroKid,01/23/2026,Liam O'Connor,Harbor Lights,,Apple Music,AU,18993,USD,59.3177,2026-01-23,1.0,59.3177,Missing ISRC
+DistroKid,03/17/2026,Devon Brooks,Velvet Rain,USAT22600388,Amazon,US,7461,USD,-31.121,2026-03-17,1.0,-31.121,Zero or negative royalty payout
+DistroKid,08/12/2026,Elena Novak,Paper Planes,,YouTube Music,BR,16098,USD,51.0792,2026-08-12,1.0,51.0792,Missing ISRC
+DistroKid,2026-13-45,Liam O'Connor,Harbor Lights,IEAC12600501,Spotify,US,24169,USD,80.9165,,1.0,80.9165,Invalid reporting date
+DistroKid,2026-13-45,Carlos Vega,Sunlit Roads,USRC12600119,Amazon,FR,24812,USD,110.241,,1.0,110.241,Invalid reporting date
+DistroKid,04/19/2026,Maya Lin,Neon Skyline,GBAYE2600042,YouTube Music,US,15000,USD,-44.3377,2026-04-19,1.0,-44.3377,Zero or negative royalty payout
+DistroKid,05/02/2026,Carlos Vega,Sunlit Roads,,YouTube Music,FR,586,USD,1.9977,2026-05-02,1.0,1.9977,Missing ISRC
+DistroKid,04/28/2026,Carlos Vega,Sunlit Roads,INVALID123,Spotify,FR,4333,USD,14.933,2026-04-28,1.0,14.933,Malformed ISRC
+DistroKid,01/27/2026,Liam O'Connor,Harbor Lights,INVALID123,Spotify,FR,13494,USD,55.5493,2026-01-27,1.0,55.5493,Malformed ISRC
+DistroKid,2026-13-45,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,FR,9410,USD,30.3792,,1.0,30.3792,Invalid reporting date
+DistroKid,03/12/2026,Priya Nair,Monsoon Drive,INVALID123,Spotify,DE,16034,USD,50.1288,2026-03-12,1.0,50.1288,Malformed ISRC
+DistroKid,03/23/2026,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,BR,18052,USD,64.23,2026-03-23,1.0,64.23,Duplicate row
+DistroKid,10/23/2026,Aarav Mehta,Midnight Echoes,USAT22600001,Amazon,CA,1029,USD,3.0233,2026-10-23,1.0,3.0233,Duplicate row
+DistroKid,08/17/2026,Carlos Vega,Sunlit Roads,USRC12600119,YouTube Music,US,22702,USD,80.6975,2026-08-17,1.0,80.6975,Duplicate row
+DistroKid,01/16/2026,Devon Brooks,Velvet Rain,USAT22600388,Amazon,US,15109,USD,58.8296,2026-01-16,1.0,58.8296,Duplicate row
+DistroKid,04/24/2026,Sofia Rossi,Golden Hour,ITB002600673,YouTube Music,AU,665,USD,1.9672,2026-04-24,1.0,1.9672,Duplicate row
+DistroKid,06/08/2026,Elena Novak,Paper Planes,DEUM72600205,Amazon,AU,1473,USD,4.9147,2026-06-08,1.0,4.9147,Duplicate row
+DistroKid,07/14/2026,Carlos Vega,Sunlit Roads,USRC12600119,YouTube Music,DE,6386,USD,22.4452,2026-07-14,1.0,22.4452,Duplicate row
+DistroKid,07/09/2026,Carlos Vega,Sunlit Roads,USRC12600119,Spotify,FR,22351,USD,79.6784,2026-07-09,1.0,79.6784,Duplicate row
+TuneCore,Jun 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Deezer,BR,16369,GBP,63.2489,,1.27,80.3261,Invalid reporting date
+TuneCore,Mar 2026,Devon Brooks,Velvet Rain,USAT22600388,Deezer,BR,14911,USD,62.9473,,1.0,62.9473,Invalid reporting date
+TuneCore,Jun 2026,Elena Novak,Paper Planes,DEUM72600205,TikTok,FR,11197,GBP,32.0141,,1.27,40.6579,Invalid reporting date
+TuneCore,May 2026,Priya Nair,Monsoon Drive,INB012600412,Deezer,BR,16924,GBP,46.8026,,1.27,59.4393,Invalid reporting date
+TuneCore,Jul 2026,Elena Novak,Paper Planes,DEUM72600205,TikTok,AU,4666,USD,12.2553,,1.0,12.2553,Invalid reporting date
+TuneCore,Sep 2026,Priya Nair,Monsoon Drive,INB012600412,Apple Music,BR,10297,USD,45.3872,,1.0,45.3872,Invalid reporting date
+TuneCore,Sep 2026,Sofia Rossi,Golden Hour,ITB002600673,TikTok,BR,809,USD,3.9342,,1.0,3.9342,Invalid reporting date
+TuneCore,Aug 2026,Priya Nair,Monsoon Drive,INB012600412,Spotify,CA,1644,USD,5.2664,,1.0,5.2664,Invalid reporting date
+TuneCore,Jul 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Spotify,FR,4438,EUR,-19.1667,,1.08,-20.7,Invalid reporting date; Zero or negative royalty payout
+TuneCore,Jul 2026,Elena Novak,Paper Planes,DEUM72600205,Apple Music,BR,11929,GBP,38.4293,,1.27,48.8052,Invalid reporting date
+TuneCore,Jun 2026,Maya Lin,Neon Skyline,GBAYE2600042,TikTok,FR,4266,USD,14.866,,1.0,14.866,Invalid reporting date
+TuneCore,Mar 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Deezer,FR,16436,USD,42.9515,,1.0,42.9515,Invalid reporting date
+TuneCore,Jun 2026,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,DE,16942,USD,56.246,,1.0,56.246,Invalid reporting date
+TuneCore,Oct 2026,Priya Nair,Monsoon Drive,INB012600412,Spotify,CA,16673,GBP,63.8718,,1.27,81.1172,Invalid reporting date
+TuneCore,Aug 2026,Priya Nair,Monsoon Drive,INB012600412,Spotify,CA,10904,GBP,30.2478,,1.27,38.4147,Invalid reporting date
+TuneCore,Oct 2026,Sofia Rossi,Golden Hour,ITB002600673,Deezer,IN,8750,GBP,39.001,,1.27,49.5313,Invalid reporting date
+TuneCore,Jul 2026,Carlos Vega,Sunlit Roads,USRC12600119,TikTok,DE,17228,GBP,74.1313,,1.27,94.1468,Invalid reporting date
+TuneCore,Jun 2026,Aarav Mehta,Midnight Echoes,USAT22600001,TikTok,AU,3651,USD,9.3004,,1.0,9.3004,Invalid reporting date
+TuneCore,Feb 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,DE,16493,GBP,79.1879,,1.27,100.5686,Invalid reporting date
+TuneCore,Mar 2026,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,BR,17268,EUR,56.7147,,1.08,61.2519,Invalid reporting date
+TuneCore,May 2026,Priya Nair,Monsoon Drive,INB012600412,TikTok,CA,8712,GBP,32.3254,,1.27,41.0533,Invalid reporting date
+TuneCore,Sep 2026,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,FR,9520,GBP,28.7332,,1.27,36.4912,Invalid reporting date
+TuneCore,Jul 2026,Devon Brooks,Velvet Rain,USAT22600388,TikTok,AU,4043,GBP,16.9465,,1.27,21.5221,Invalid reporting date
+TuneCore,Feb 2026,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,FR,1428,EUR,6.9805,,1.08,7.5389,Invalid reporting date
+TuneCore,May 2026,Sofia Rossi,Golden Hour,ITB002600673,TikTok,CA,7061,USD,32.2679,,1.0,32.2679,Invalid reporting date
+TuneCore,Apr 2026,Elena Novak,Paper Planes,DEUM72600205,Deezer,IN,1713,GBP,-8.159,,1.27,-10.3619,Invalid reporting date; Zero or negative royalty payout
+TuneCore,Mar 2026,Priya Nair,Monsoon Drive,INB012600412,TikTok,US,15529,USD,65.2681,,1.0,65.2681,Invalid reporting date
+TuneCore,May 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Spotify,FR,15637,EUR,64.5237,,1.08,69.6856,Invalid reporting date
+TuneCore,Jan 2026,Maya Lin,Neon Skyline,GBAYE2600042,TikTok,DE,7659,GBP,33.2915,,1.27,42.2802,Invalid reporting date
+TuneCore,May 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Spotify,,13058,EUR,38.7271,,1.08,41.8253,Invalid reporting date; Missing country
+TuneCore,Oct 2026,Priya Nair,Monsoon Drive,INB012600412,TikTok,BR,9374,EUR,46.6145,,1.08,50.3437,Invalid reporting date
+TuneCore,Jun 2026,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,DE,8990,USD,40.6531,,1.0,40.6531,Invalid reporting date
+TuneCore,Jun 2026,Carlos Vega,Sunlit Roads,USRC12600119,Deezer,IN,511,GBP,1.7082,,1.27,2.1694,Invalid reporting date
+TuneCore,Feb 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Deezer,DE,16934,EUR,46.007,,1.08,49.6876,Invalid reporting date
+TuneCore,May 2026,Priya Nair,Monsoon Drive,INB012600412,Apple Music,BR,8178,USD,25.7768,,1.0,25.7768,Invalid reporting date
+TuneCore,May 2026,Devon Brooks,Velvet Rain,USAT22600388,Deezer,US,424,EUR,1.7529,,1.08,1.8931,Invalid reporting date
+TuneCore,Jun 2026,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,GB,5283,EUR,22.2688,,1.08,24.0503,Invalid reporting date
+TuneCore,Sep 2026,Priya Nair,Monsoon Drive,INB012600412,Apple Music,DE,7286,USD,35.6533,,1.0,35.6533,Invalid reporting date
+TuneCore,Apr 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Spotify,IN,15478,GBP,69.7282,,1.27,88.5548,Invalid reporting date
+TuneCore,Oct 2026,Sofia Rossi,Golden Hour,ITB002600673,TikTok,GB,17357,GBP,-59.0912,,1.27,-75.0458,Invalid reporting date; Zero or negative royalty payout
+TuneCore,Aug 2026,Carlos Vega,Sunlit Roads,USRC12600119,Deezer,GB,5441,EUR,25.2256,,1.08,27.2436,Invalid reporting date
+TuneCore,Aug 2026,Maya Lin,Neon Skyline,GBAYE2600042,Deezer,DE,16773,EUR,75.843,,1.08,81.9104,Invalid reporting date
+TuneCore,Jan 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Spotify,AU,15201,GBP,68.6673,,1.27,87.2075,Invalid reporting date
+TuneCore,Feb 2026,Elena Novak,Paper Planes,DEUM72600205,Spotify,US,2443,USD,8.6952,,1.0,8.6952,Invalid reporting date
+TuneCore,Mar 2026,Sofia Rossi,Golden Hour,ITB002600673,Deezer,AU,1089,EUR,3.8356,,1.08,4.1424,Invalid reporting date
+TuneCore,Oct 2026,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,DE,12419,EUR,33.5391,,1.08,36.2222,Invalid reporting date
+TuneCore,Mar 2026,Maya Lin,Neon Skyline,GBAYE2600042,Spotify,IN,5898,GBP,20.5406,,1.27,26.0866,Invalid reporting date
+TuneCore,Aug 2026,Devon Brooks,Velvet Rain,USAT22600388,TikTok,AU,15221,GBP,65.4158,,1.27,83.0781,Invalid reporting date
+TuneCore,Feb 2026,Sofia Rossi,Golden Hour,ITB002600673,Deezer,US,11392,USD,36.3305,,1.0,36.3305,Invalid reporting date
+TuneCore,Jan 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Spotify,BR,7936,USD,21.1751,,1.0,21.1751,Invalid reporting date
+TuneCore,Oct 2026,Elena Novak,Paper Planes,DEUM72600205,Spotify,IN,1499,EUR,5.3925,,1.08,5.8239,Invalid reporting date
+TuneCore,Oct 2026,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,FR,16561,EUR,51.0974,,1.08,55.1852,Invalid reporting date
+TuneCore,Sep 2026,Elena Novak,Paper Planes,DEUM72600205,Apple Music,IN,9938,USD,49.3346,,1.0,49.3346,Invalid reporting date
+TuneCore,Oct 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,BR,5788,GBP,-24.2915,,1.27,-30.8502,Invalid reporting date; Zero or negative royalty payout
+TuneCore,Jul 2026,Liam O'Connor,Harbor Lights,IEAC12600501,TikTok,DE,17235,EUR,73.0897,,1.08,78.9369,Invalid reporting date
+TuneCore,Mar 2026,Sofia Rossi,Golden Hour,ITB002600673,Deezer,BR,7946,USD,25.8391,,1.0,25.8391,Invalid reporting date
+TuneCore,May 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Spotify,IN,17416,USD,60.4518,,1.0,60.4518,Invalid reporting date
+TuneCore,Apr 2026,Sofia Rossi,Golden Hour,ITB002600673,Spotify,US,12209,USD,46.8714,,1.0,46.8714,Invalid reporting date
+TuneCore,Oct 2026,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,IN,6215,GBP,26.7914,,1.27,34.0251,Invalid reporting date
+TuneCore,Mar 2026,Devon Brooks,Velvet Rain,USAT22600388,TikTok,BR,552,USD,2.6733,,1.0,2.6733,Invalid reporting date
+TuneCore,May 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,AU,7892,GBP,26.0755,,1.27,33.1159,Invalid reporting date
+TuneCore,Sep 2026,Devon Brooks,Velvet Rain,,Deezer,BR,8620,EUR,32.6012,,1.08,35.2093,Missing ISRC; Invalid reporting date
+TuneCore,Jan 2026,Priya Nair,Monsoon Drive,INB012600412,Spotify,IN,6706,EUR,22.0111,,1.08,23.772,Invalid reporting date
+TuneCore,Jun 2026,Devon Brooks,Velvet Rain,USAT22600388,TikTok,IN,13733,EUR,39.5652,,1.08,42.7304,Invalid reporting date
+TuneCore,Sep 2026,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,BR,11111,EUR,48.9817,,1.08,52.9002,Invalid reporting date
+TuneCore,Apr 2026,Carlos Vega,Sunlit Roads,USRC12600119,Spotify,US,4636,GBP,17.9245,,1.27,22.7641,Invalid reporting date
+TuneCore,Apr 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Spotify,GB,259,EUR,0.7365,,1.08,0.7954,Invalid reporting date
+TuneCore,Sep 2026,Elena Novak,Paper Planes,DEUM72600205,Deezer,,16621,EUR,57.0599,,1.08,61.6247,Invalid reporting date; Missing country
+TuneCore,Oct 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Deezer,,598,GBP,2.5747,,1.27,3.2699,Invalid reporting date; Missing country
+TuneCore,May 2026,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,IN,3556,USD,13.5518,,1.0,13.5518,Invalid reporting date
+TuneCore,Jul 2026,Priya Nair,Monsoon Drive,INB012600412,TikTok,BR,8809,EUR,23.7627,,1.08,25.6637,Invalid reporting date
+TuneCore,Jan 2026,Devon Brooks,Velvet Rain,USAT22600388,Deezer,GB,2691,GBP,13.399,,1.27,17.0167,Invalid reporting date
+TuneCore,Mar 2026,Sofia Rossi,Golden Hour,ITB002600673,Deezer,GB,1888,GBP,4.7646,,1.27,6.051,Invalid reporting date
+TuneCore,Apr 2026,Priya Nair,Monsoon Drive,INB012600412,Deezer,IN,3174,GBP,15.2285,,1.27,19.3402,Invalid reporting date
+TuneCore,May 2026,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,US,1575,USD,6.6324,,1.0,6.6324,Invalid reporting date
+TuneCore,Jul 2026,Aarav Mehta,Midnight Echoes,USAT22600001,TikTok,GB,6838,GBP,19.56,,1.27,24.8412,Invalid reporting date
+TuneCore,Mar 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,GB,17763,EUR,61.4532,,1.08,66.3695,Invalid reporting date
+TuneCore,Feb 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Deezer,FR,3250,EUR,10.0112,,1.08,10.8121,Invalid reporting date
+TuneCore,Aug 2026,Priya Nair,Monsoon Drive,INB012600412,Deezer,BR,1020,GBP,3.247,,1.27,4.1237,Invalid reporting date
+TuneCore,Jul 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,GB,6136,GBP,24.3273,,1.27,30.8957,Invalid reporting date
+TuneCore,Jul 2026,Elena Novak,Paper Planes,DEUM72600205,Apple Music,DE,2458,USD,7.7917,,1.0,7.7917,Invalid reporting date
+TuneCore,Jun 2026,Priya Nair,Monsoon Drive,INB012600412,Apple Music,BR,3541,USD,8.8985,,1.0,8.8985,Invalid reporting date
+TuneCore,Aug 2026,Maya Lin,Neon Skyline,GBAYE2600042,Spotify,AU,4391,USD,13.0346,,1.0,13.0346,Invalid reporting date
+TuneCore,Jun 2026,Priya Nair,Monsoon Drive,INB012600412,Deezer,,3099,GBP,12.3808,,1.27,15.7236,Invalid reporting date; Missing country
+TuneCore,May 2026,Liam O'Connor,Harbor Lights,IEAC12600501,TikTok,DE,2825,GBP,13.4268,,1.27,17.052,Invalid reporting date
+TuneCore,Mar 2026,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,GB,8861,EUR,28.0984,,1.08,30.3463,Invalid reporting date
+TuneCore,Jul 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Deezer,CA,9872,EUR,43.9962,,1.08,47.5159,Invalid reporting date
+TuneCore,Jan 2026,Elena Novak,Paper Planes,DEUM72600205,Deezer,AU,15053,USD,42.7313,,1.0,42.7313,Invalid reporting date
+TuneCore,Mar 2026,Priya Nair,Monsoon Drive,INB012600412,TikTok,CA,14475,EUR,51.7704,,1.08,55.912,Invalid reporting date
+TuneCore,Jun 2026,Sofia Rossi,Golden Hour,ITB002600673,Deezer,CA,10345,USD,50.8088,,1.0,50.8088,Invalid reporting date
+TuneCore,Jul 2026,Elena Novak,Paper Planes,DEUM72600205,TikTok,FR,10728,EUR,34.3376,,1.08,37.0846,Invalid reporting date
+TuneCore,Apr 2026,Carlos Vega,Sunlit Roads,USRC12600119,Spotify,BR,931,GBP,3.4019,,1.27,4.3204,Invalid reporting date
+TuneCore,May 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Deezer,CA,16411,USD,67.0117,,1.0,67.0117,Invalid reporting date
+TuneCore,Sep 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Deezer,AU,2473,EUR,12.3075,,1.08,13.2921,Invalid reporting date
+TuneCore,Oct 2026,Aarav Mehta,Midnight Echoes,USAT22600001,TikTok,GB,11831,GBP,56.0642,,1.27,71.2015,Invalid reporting date
+TuneCore,Oct 2026,Priya Nair,Monsoon Drive,INB012600412,Apple Music,AU,5500,GBP,22.1743,,1.27,28.1614,Invalid reporting date
+TuneCore,Apr 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Deezer,IN,3521,USD,9.6705,,1.0,9.6705,Invalid reporting date
+TuneCore,Jan 2026,Sofia Rossi,Golden Hour,ITB002600673,Deezer,BR,16449,USD,55.3084,,1.0,55.3084,Invalid reporting date
+TuneCore,Jun 2026,Maya Lin,Neon Skyline,GBAYE2600042,TikTok,FR,3853,GBP,10.9972,,1.27,13.9664,Invalid reporting date
+TuneCore,Aug 2026,Sofia Rossi,Golden Hour,ITB002600673,Spotify,FR,11463,EUR,-31.4551,,1.08,-33.9715,Invalid reporting date; Zero or negative royalty payout
+TuneCore,Mar 2026,Maya Lin,Neon Skyline,GBAYE2600042,TikTok,IN,790,EUR,3.2547,,1.08,3.5151,Invalid reporting date
+TuneCore,Jul 2026,Priya Nair,Monsoon Drive,INB012600412,Deezer,DE,14021,EUR,43.1796,,1.08,46.634,Invalid reporting date
+TuneCore,Apr 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Deezer,BR,1006,GBP,4.0595,,1.27,5.1556,Invalid reporting date
+TuneCore,Feb 2026,Aarav Mehta,Midnight Echoes,USAT22600001,TikTok,GB,7088,USD,22.6523,,1.0,22.6523,Invalid reporting date
+TuneCore,May 2026,Priya Nair,Monsoon Drive,INB012600412,Apple Music,BR,10731,USD,39.1024,,1.0,39.1024,Invalid reporting date
+TuneCore,Jun 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,BR,12912,GBP,35.9674,,1.27,45.6786,Invalid reporting date
+TuneCore,Jun 2026,Maya Lin,Neon Skyline,GBAYE2600042,TikTok,GB,4439,EUR,12.4055,,1.08,13.3979,Invalid reporting date
+TuneCore,Jul 2026,Liam O'Connor,Harbor Lights,IEAC12600501,TikTok,AU,13754,GBP,39.1256,,1.27,49.6895,Invalid reporting date
+TuneCore,Jun 2026,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,BR,16094,EUR,45.8798,,1.08,49.5502,Invalid reporting date
+TuneCore,Jul 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Deezer,BR,15929,USD,47.593,,1.0,47.593,Invalid reporting date
+TuneCore,Oct 2026,Liam O'Connor,Harbor Lights,IEAC12600501,TikTok,US,14594,EUR,42.5872,,1.08,45.9942,Invalid reporting date
+TuneCore,May 2026,Devon Brooks,Velvet Rain,USAT22600388,Deezer,DE,1121,EUR,3.4326,,1.08,3.7072,Invalid reporting date
+TuneCore,Jul 2026,Maya Lin,Neon Skyline,GBAYE2600042,Deezer,US,3792,EUR,16.8281,,1.08,18.1743,Invalid reporting date
+TuneCore,May 2026,Elena Novak,Paper Planes,DEUM72600205,Spotify,CA,13981,USD,60.6771,,1.0,60.6771,Invalid reporting date
+TuneCore,Feb 2026,Sofia Rossi,Golden Hour,ITB002600673,Spotify,BR,8661,EUR,40.3213,,1.08,43.547,Invalid reporting date
+TuneCore,Jun 2026,Elena Novak,Paper Planes,DEUM72600205,TikTok,AU,6927,GBP,27.4989,,1.27,34.9236,Invalid reporting date
+TuneCore,Sep 2026,Elena Novak,Paper Planes,DEUM72600205,TikTok,CA,6831,USD,26.8129,,1.0,26.8129,Invalid reporting date
+TuneCore,Sep 2026,Priya Nair,Monsoon Drive,INB012600412,Deezer,GB,9639,EUR,37.899,,1.08,40.9309,Invalid reporting date
+TuneCore,Mar 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,IN,9137,GBP,25.7409,,1.27,32.6909,Invalid reporting date
+TuneCore,May 2026,Elena Novak,Paper Planes,DEUM72600205,Spotify,AU,12918,EUR,36.8864,,1.08,39.8373,Invalid reporting date
+TuneCore,Jul 2026,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,BR,13250,GBP,57.9622,,1.27,73.612,Invalid reporting date
+TuneCore,Jul 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Deezer,GB,3102,GBP,15.294,,1.27,19.4234,Invalid reporting date
+TuneCore,Jun 2026,Elena Novak,Paper Planes,DEUM72600205,TikTok,CA,14128,USD,52.7933,,1.0,52.7933,Invalid reporting date
+TuneCore,Jan 2026,Sofia Rossi,Golden Hour,ITB002600673,Deezer,GB,11313,GBP,49.8409,,1.27,63.2979,Invalid reporting date
+TuneCore,Jan 2026,Aarav Mehta,Midnight Echoes,USAT22600001,TikTok,AU,4121,USD,14.8488,,1.0,14.8488,Invalid reporting date
+TuneCore,Jul 2026,Devon Brooks,Velvet Rain,,TikTok,CA,5259,EUR,14.3747,,1.08,15.5247,Missing ISRC; Invalid reporting date
+TuneCore,Apr 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Spotify,AU,13037,GBP,42.5498,,1.27,54.0382,Invalid reporting date
+TuneCore,Oct 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Deezer,IN,7043,EUR,18.9798,,1.08,20.4982,Invalid reporting date
+TuneCore,Mar 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Deezer,AU,314,GBP,1.0547,,1.27,1.3395,Invalid reporting date
+TuneCore,Feb 2026,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,GB,7552,EUR,20.5666,,1.08,22.2119,Invalid reporting date
+TuneCore,Mar 2026,Carlos Vega,Sunlit Roads,USRC12600119,Spotify,GB,12591,USD,51.6727,,1.0,51.6727,Invalid reporting date
+TuneCore,Mar 2026,Carlos Vega,Sunlit Roads,USRC12600119,Deezer,AU,14471,EUR,62.3133,,1.08,67.2984,Invalid reporting date
+TuneCore,Mar 2026,Elena Novak,Paper Planes,DEUM72600205,Deezer,AU,2890,USD,8.2366,,1.0,8.2366,Invalid reporting date
+TuneCore,Feb 2026,Priya Nair,Monsoon Drive,INB012600412,Apple Music,IN,4631,USD,14.7841,,1.0,14.7841,Invalid reporting date
+TuneCore,Sep 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,IN,9934,USD,37.6933,,1.0,37.6933,Invalid reporting date
+TuneCore,May 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Spotify,BR,7892,EUR,27.3435,,1.08,29.531,Invalid reporting date
+TuneCore,Oct 2026,Aarav Mehta,Midnight Echoes,USAT22600001,TikTok,AU,11882,EUR,33.6256,,1.08,36.3156,Invalid reporting date
+TuneCore,Jan 2026,Sofia Rossi,Golden Hour,ITB002600673,Spotify,CA,2441,USD,9.6869,,1.0,9.6869,Invalid reporting date
+TuneCore,Sep 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Deezer,AU,16650,EUR,67.7893,,1.08,73.2124,Invalid reporting date
+TuneCore,May 2026,Maya Lin,Neon Skyline,GBAYE2600042,TikTok,GB,17632,GBP,71.2354,,1.27,90.469,Invalid reporting date
+TuneCore,Feb 2026,Carlos Vega,Sunlit Roads,USRC12600119,TikTok,CA,17626,EUR,61.2826,,1.08,66.1852,Invalid reporting date
+TuneCore,Mar 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Spotify,BR,8061,USD,38.7861,,1.0,38.7861,Invalid reporting date
+TuneCore,Mar 2026,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,US,5805,USD,14.6963,,1.0,14.6963,Invalid reporting date
+TuneCore,May 2026,Devon Brooks,Velvet Rain,USAT22600388,Spotify,GB,5521,EUR,15.5545,,1.08,16.7989,Invalid reporting date
+TuneCore,May 2026,Priya Nair,Monsoon Drive,INB012600412,Apple Music,GB,14118,EUR,53.7844,,1.08,58.0872,Invalid reporting date
+TuneCore,Mar 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Spotify,CA,16421,GBP,47.9034,,1.27,60.8373,Invalid reporting date
+TuneCore,Jan 2026,Elena Novak,Paper Planes,DEUM72600205,Apple Music,IN,16723,USD,-43.6486,,1.0,-43.6486,Invalid reporting date; Zero or negative royalty payout
+TuneCore,Jan 2026,Liam O'Connor,Harbor Lights,IEAC12600501,TikTok,AU,4967,USD,23.9802,,1.0,23.9802,Invalid reporting date
+TuneCore,Oct 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Spotify,FR,10533,EUR,48.0831,,1.08,51.9297,Invalid reporting date
+TuneCore,Jul 2026,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,GB,7363,GBP,36.4729,,1.27,46.3206,Invalid reporting date
+TuneCore,Jan 2026,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,FR,10774,USD,41.8325,,1.0,41.8325,Invalid reporting date
+TuneCore,Sep 2026,Elena Novak,Paper Planes,DEUM72600205,TikTok,IN,15251,EUR,60.6872,,1.08,65.5422,Invalid reporting date
+TuneCore,Oct 2026,Carlos Vega,Sunlit Roads,USRC12600119,Spotify,FR,258,EUR,0.6604,,1.08,0.7132,Invalid reporting date
+TuneCore,Jun 2026,Priya Nair,Monsoon Drive,INB012600412,TikTok,GB,97,GBP,0.3337,,1.27,0.4238,Invalid reporting date
+TuneCore,Mar 2026,Liam O'Connor,Harbor Lights,,TikTok,CA,16172,USD,79.7506,,1.0,79.7506,Missing ISRC; Invalid reporting date
+TuneCore,Feb 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Deezer,GB,12255,EUR,60.4954,,1.08,65.335,Invalid reporting date
+TuneCore,Mar 2026,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,IN,2090,EUR,8.6863,,1.08,9.3812,Invalid reporting date
+TuneCore,Apr 2026,Liam O'Connor,Harbor Lights,IEAC12600501,TikTok,GB,10740,EUR,39.0065,,1.08,42.127,Invalid reporting date
+TuneCore,Aug 2026,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,FR,5142,USD,14.968,,1.0,14.968,Invalid reporting date
+TuneCore,Mar 2026,Elena Novak,Paper Planes,DEUM72600205,Apple Music,GB,14858,EUR,54.356,,1.08,58.7045,Invalid reporting date
+TuneCore,May 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Spotify,FR,7095,EUR,20.3684,,1.08,21.9979,Invalid reporting date
+TuneCore,Jul 2026,Devon Brooks,Velvet Rain,USAT22600388,TikTok,BR,8575,USD,22.1038,,1.0,22.1038,Invalid reporting date
+TuneCore,Mar 2026,Maya Lin,Neon Skyline,GBAYE2600042,TikTok,,15190,USD,68.503,,1.0,68.503,Invalid reporting date; Missing country
+TuneCore,Feb 2026,Carlos Vega,Sunlit Roads,USRC12600119,Spotify,CA,6542,EUR,22.443,,1.08,24.2384,Invalid reporting date
+TuneCore,Aug 2026,Aarav Mehta,Midnight Echoes,,Apple Music,DE,2162,USD,10.283,,1.0,10.283,Missing ISRC; Invalid reporting date
+TuneCore,Oct 2026,Maya Lin,Neon Skyline,GBAYE2600042,Deezer,AU,1449,EUR,3.8059,,1.08,4.1104,Invalid reporting date
+TuneCore,Mar 2026,Sofia Rossi,Golden Hour,ITB002600673,TikTok,FR,1016,EUR,4.2754,,1.08,4.6174,Invalid reporting date
+TuneCore,Jan 2026,Devon Brooks,Velvet Rain,USAT22600388,Deezer,IN,9220,EUR,43.4129,,1.08,46.8859,Invalid reporting date
+TuneCore,Jul 2026,Liam O'Connor,Harbor Lights,IEAC12600501,TikTok,DE,15746,USD,42.8182,,1.0,42.8182,Invalid reporting date
+TuneCore,Oct 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,BR,12583,GBP,42.7543,,1.27,54.298,Invalid reporting date
+TuneCore,Apr 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,US,8911,USD,22.8581,,1.0,22.8581,Invalid reporting date
+TuneCore,Oct 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Spotify,IN,15506,GBP,52.6209,,1.27,66.8285,Invalid reporting date
+TuneCore,Jan 2026,Elena Novak,Paper Planes,DEUM72600205,Deezer,IN,7952,EUR,30.4897,,1.08,32.9289,Invalid reporting date
+TuneCore,Jun 2026,Priya Nair,Monsoon Drive,INB012600412,Spotify,FR,5742,USD,17.7507,,1.0,17.7507,Invalid reporting date
+TuneCore,Sep 2026,Priya Nair,Monsoon Drive,INB012600412,Spotify,CA,4706,GBP,22.9226,,1.27,29.1117,Invalid reporting date
+TuneCore,Jan 2026,Maya Lin,Neon Skyline,GBAYE2600042,TikTok,,1890,USD,7.5679,,1.0,7.5679,Invalid reporting date; Missing country
+TuneCore,Jun 2026,Carlos Vega,Sunlit Roads,USRC12600119,TikTok,,11215,GBP,33.013,,1.27,41.9265,Invalid reporting date; Missing country
+TuneCore,Jul 2026,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,AU,17295,EUR,84.7697,,1.08,91.5513,Invalid reporting date
+TuneCore,Aug 2026,Devon Brooks,Velvet Rain,USAT22600388,TikTok,BR,10621,USD,52.464,,1.0,52.464,Invalid reporting date
+TuneCore,Mar 2026,Priya Nair,Monsoon Drive,INB012600412,Apple Music,AU,7365,GBP,29.2565,,1.27,37.1558,Invalid reporting date
+TuneCore,Oct 2026,Carlos Vega,Sunlit Roads,USRC12600119,Spotify,AU,5873,GBP,14.7089,,1.27,18.6803,Invalid reporting date
+TuneCore,Oct 2026,Carlos Vega,Sunlit Roads,USRC12600119,TikTok,GB,10477,GBP,31.9783,,1.27,40.6124,Invalid reporting date
+TuneCore,Jun 2026,Priya Nair,Monsoon Drive,INB012600412,Spotify,DE,2599,USD,8.7509,,1.0,8.7509,Invalid reporting date
+TuneCore,May 2026,Priya Nair,Monsoon Drive,INB012600412,Spotify,GB,14685,USD,46.4491,,1.0,46.4491,Invalid reporting date
+TuneCore,Aug 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Deezer,DE,1627,EUR,5.85,,1.08,6.318,Invalid reporting date
+TuneCore,Sep 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Spotify,IN,11559,GBP,39.7441,,1.27,50.475,Invalid reporting date
+TuneCore,Feb 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Deezer,GB,9713,USD,32.0217,,1.0,32.0217,Invalid reporting date
+TuneCore,Feb 2026,Carlos Vega,Sunlit Roads,USRC12600119,Deezer,FR,2507,GBP,12.1704,,1.27,15.4564,Invalid reporting date
+TuneCore,Aug 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,DE,14183,GBP,-41.3079,,1.27,-52.461,Invalid reporting date; Zero or negative royalty payout
+TuneCore,Oct 2026,Elena Novak,Paper Planes,DEUM72600205,Apple Music,CA,6275,EUR,26.6248,,1.08,28.7548,Invalid reporting date
+TuneCore,Oct 2026,Elena Novak,Paper Planes,DEUM72600205,Apple Music,BR,3192,USD,11.1154,,1.0,11.1154,Invalid reporting date
+TuneCore,Sep 2026,Aarav Mehta,Midnight Echoes,,TikTok,IN,14061,USD,45.5066,,1.0,45.5066,Missing ISRC; Invalid reporting date
+TuneCore,Mar 2026,Carlos Vega,Sunlit Roads,USRC12600119,Deezer,CA,9612,USD,35.4099,,1.0,35.4099,Invalid reporting date
+TuneCore,Jul 2026,Sofia Rossi,Golden Hour,ITB002600673,Deezer,DE,8733,USD,35.846,,1.0,35.846,Invalid reporting date
+TuneCore,Aug 2026,Priya Nair,Monsoon Drive,INB012600412,Apple Music,BR,6163,EUR,16.0949,,1.08,17.3825,Invalid reporting date
+TuneCore,Feb 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Deezer,FR,5002,GBP,20.8517,,1.27,26.4817,Invalid reporting date
+TuneCore,Aug 2026,Elena Novak,Paper Planes,DEUM72600205,TikTok,BR,2048,EUR,9.3102,,1.08,10.055,Invalid reporting date
+TuneCore,Jan 2026,Sofia Rossi,Golden Hour,ITB002600673,Deezer,DE,9842,USD,34.3192,,1.0,34.3192,Invalid reporting date
+TuneCore,Mar 2026,Carlos Vega,Sunlit Roads,USRC12600119,Deezer,US,5527,USD,24.9884,,1.0,24.9884,Invalid reporting date
+TuneCore,Feb 2026,Elena Novak,Paper Planes,DEUM72600205,Deezer,GB,4895,GBP,15.3934,,1.27,19.5496,Invalid reporting date
+TuneCore,Jan 2026,Priya Nair,Monsoon Drive,INB012600412,TikTok,AU,9100,GBP,33.1731,,1.27,42.1298,Invalid reporting date
+TuneCore,Feb 2026,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,CA,3333,USD,13.0211,,1.0,13.0211,Invalid reporting date
+TuneCore,Oct 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,,8705,EUR,36.0123,,1.08,38.8933,Invalid reporting date; Missing country
+TuneCore,Jul 2026,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,US,4763,GBP,19.1551,,1.27,24.327,Invalid reporting date
+TuneCore,May 2026,Elena Novak,Paper Planes,DEUM72600205,Apple Music,,1665,GBP,6.1406,,1.27,7.7986,Invalid reporting date; Missing country
+TuneCore,Feb 2026,Devon Brooks,Velvet Rain,USAT22600388,Deezer,IN,9236,EUR,42.9066,,1.08,46.3391,Invalid reporting date
+TuneCore,Feb 2026,Priya Nair,Monsoon Drive,INB012600412,Deezer,IN,8878,GBP,31.4453,,1.27,39.9355,Invalid reporting date
+TuneCore,Sep 2026,Sofia Rossi,Golden Hour,ITB002600673,Deezer,DE,16974,EUR,-77.2749,,1.08,-83.4569,Invalid reporting date; Zero or negative royalty payout
+TuneCore,Apr 2026,Carlos Vega,Sunlit Roads,USRC12600119,TikTok,IN,17229,GBP,44.3194,,1.27,56.2856,Invalid reporting date
+TuneCore,Apr 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Deezer,CA,15006,USD,71.9549,,1.0,71.9549,Invalid reporting date
+TuneCore,Jul 2026,Liam O'Connor,Harbor Lights,IEAC12600501,TikTok,BR,4109,GBP,10.5865,,1.27,13.4449,Invalid reporting date
+TuneCore,May 2026,Sofia Rossi,Golden Hour,ITB002600673,Deezer,GB,11510,EUR,33.4801,,1.08,36.1585,Invalid reporting date
+TuneCore,Apr 2026,Aarav Mehta,Midnight Echoes,USAT22600001,TikTok,IN,5388,GBP,23.9743,,1.27,30.4474,Invalid reporting date
+TuneCore,Jan 2026,Devon Brooks,Velvet Rain,USAT22600388,TikTok,BR,13468,GBP,34.3452,,1.27,43.6184,Invalid reporting date
+TuneCore,Jun 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Deezer,CA,7382,EUR,29.682,,1.08,32.0566,Invalid reporting date
+TuneCore,Jun 2026,Priya Nair,Monsoon Drive,INB012600412,Spotify,AU,15090,EUR,45.9569,,1.08,49.6335,Invalid reporting date
+TuneCore,Sep 2026,Priya Nair,Monsoon Drive,INB012600412,Apple Music,GB,9312,EUR,39.2131,,1.08,42.3501,Invalid reporting date
+TuneCore,Jun 2026,Priya Nair,Monsoon Drive,INB012600412,TikTok,IN,9122,EUR,37.7678,,1.08,40.7892,Invalid reporting date
+TuneCore,Mar 2026,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,US,13291,GBP,43.8465,,1.27,55.6851,Invalid reporting date
+TuneCore,Jan 2026,Devon Brooks,Velvet Rain,USAT22600388,TikTok,IN,13765,EUR,47.774,,1.08,51.5959,Invalid reporting date
+TuneCore,Mar 2026,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,US,5805,USD,14.6963,,1.0,14.6963,Duplicate row; Invalid reporting date
+TuneCore,Mar 2026,Sofia Rossi,Golden Hour,ITB002600673,TikTok,FR,1016,EUR,4.2754,,1.08,4.6174,Duplicate row; Invalid reporting date
+TuneCore,Apr 2026,Liam O'Connor,Harbor Lights,IEAC12600501,TikTok,GB,10740,EUR,39.0065,,1.08,42.127,Duplicate row; Invalid reporting date
+TuneCore,May 2026,Devon Brooks,Velvet Rain,USAT22600388,Deezer,US,424,EUR,1.7529,,1.08,1.8931,Duplicate row; Invalid reporting date
+TuneCore,May 2026,Priya Nair,Monsoon Drive,INB012600412,TikTok,CA,8712,GBP,32.3254,,1.27,41.0533,Duplicate row; Invalid reporting date
+TuneCore,Jun 2026,Priya Nair,Monsoon Drive,INB012600412,TikTok,IN,9122,EUR,37.7678,,1.08,40.7892,Duplicate row; Invalid reporting date
+Apple Music,2026-07-03,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,CA,29905,USD,263.822,,1.0,263.822,Invalid reporting date
+Apple Music,2026-03-07,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,CA,9826,USD,61.8331,,1.0,61.8331,Invalid reporting date
+Apple Music,2026-07-01,Priya Nair,Monsoon Drive,INB012600412,Apple Music,IN,21644,EUR,135.6624,,1.08,146.5154,Invalid reporting date
+Apple Music,2026-05-31,Priya Nair,Monsoon Drive,INB012600412,Apple Music,BR,12379,USD,83.9504,,1.0,83.9504,Invalid reporting date
+Apple Music,2026-09-14,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,GB,15673,EUR,135.8579,,1.08,146.7265,Invalid reporting date
+Apple Music,2026-03-19,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,DE,1971,USD,16.9753,,1.0,16.9753,Invalid reporting date
+Apple Music,2026-04-03,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,GB,4893,EUR,34.0022,,1.08,36.7224,Invalid reporting date
+Apple Music,2026-01-03,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,BR,10469,EUR,82.7417,,1.08,89.361,Invalid reporting date
+Apple Music,2026-09-08,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,GB,19083,USD,158.2639,,1.0,158.2639,Invalid reporting date
+Apple Music,2026-09-02,Liam O'Connor,Harbor Lights,BAD-ISRC,Apple Music,AU,13418,USD,97.778,,1.0,97.778,Malformed ISRC; Invalid reporting date
+Apple Music,2026-01-08,Elena Novak,Paper Planes,DEUM72600205,Apple Music,FR,24142,USD,0.0,,1.0,0.0,Invalid reporting date; Zero or negative royalty payout
+Apple Music,2026-04-26,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,FR,20735,EUR,170.0438,,1.08,183.6473,Invalid reporting date
+Apple Music,2026-03-27,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,GB,16693,USD,129.638,,1.0,129.638,Invalid reporting date
+Apple Music,2026-09-26,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,FR,15139,EUR,123.8899,,1.08,133.8011,Invalid reporting date
+Apple Music,2026-09-08,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,FR,11430,USD,102.7376,,1.0,102.7376,Invalid reporting date
+Apple Music,2026-03-09,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,IN,826,USD,5.522,,1.0,5.522,Invalid reporting date
+Apple Music,2026-01-20,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,AU,4235,EUR,30.0675,,1.08,32.4729,Invalid reporting date
+Apple Music,2026-02-25,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,US,19661,USD,176.6352,,1.0,176.6352,Invalid reporting date
+Apple Music,2026-10-08,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,CA,14759,EUR,105.3905,,1.08,113.8217,Invalid reporting date
+Apple Music,2026-01-05,Elena Novak,Paper Planes,DEUM72600205,Apple Music,CA,22980,EUR,185.1549,,1.08,199.9673,Invalid reporting date
+Apple Music,2026-03-12,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,AU,20607,USD,161.0829,,1.0,161.0829,Invalid reporting date
+Apple Music,2026-02-24,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,BR,9463,USD,60.0147,,1.0,60.0147,Invalid reporting date
+Apple Music,2026-04-14,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,FR,27446,EUR,207.7508,,1.08,224.3709,Invalid reporting date
+Apple Music,2026-04-17,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,BR,18161,EUR,136.0089,,1.08,146.8896,Invalid reporting date
+Apple Music,2026-02-26,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,BR,22208,USD,139.1777,,1.0,139.1777,Invalid reporting date
+Apple Music,2026-05-12,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,IN,23909,EUR,195.354,,1.08,210.9823,Invalid reporting date
+Apple Music,2026-02-21,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,DE,8854,USD,65.4561,,1.0,65.4561,Invalid reporting date
+Apple Music,2026-08-07,Priya Nair,Monsoon Drive,INB012600412,Apple Music,GB,26466,USD,212.5299,,1.0,212.5299,Invalid reporting date
+Apple Music,2026-03-29,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,FR,516,EUR,4.4149,,1.08,4.7681,Invalid reporting date
+Apple Music,2026-07-10,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,FR,28985,USD,237.6539,,1.0,237.6539,Invalid reporting date
+Apple Music,2026-07-17,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,BR,15159,EUR,103.3162,,1.08,111.5815,Invalid reporting date
+Apple Music,2026-01-31,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,DE,3904,USD,24.976,,1.0,24.976,Invalid reporting date
+Apple Music,2026-08-13,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,DE,26488,EUR,204.1385,,1.08,220.4696,Invalid reporting date
+Apple Music,2026-03-08,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,BR,28464,EUR,229.2318,,1.08,247.5703,Invalid reporting date
+Apple Music,2026-05-14,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,FR,14640,USD,89.8591,,1.0,89.8591,Invalid reporting date
+Apple Music,2026-09-23,Elena Novak,Paper Planes,DEUM72600205,Apple Music,GB,22149,EUR,190.9118,,1.08,206.1847,Invalid reporting date
+Apple Music,2026-07-17,Elena Novak,Paper Planes,DEUM72600205,Apple Music,DE,15991,USD,0.0,,1.0,0.0,Invalid reporting date; Zero or negative royalty payout
+Apple Music,2026-09-11,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,DE,16766,USD,143.2912,,1.0,143.2912,Invalid reporting date
+Apple Music,2026-05-23,Priya Nair,Monsoon Drive,INB012600412,Apple Music,US,8093,USD,56.5918,,1.0,56.5918,Invalid reporting date
+Apple Music,2026-02-10,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,BR,13414,EUR,113.3659,,1.08,122.4352,Invalid reporting date
+Apple Music,2026-08-17,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,FR,3084,USD,26.4292,,1.0,26.4292,Invalid reporting date
+Apple Music,2026-01-19,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,US,3563,USD,25.6904,,1.0,25.6904,Invalid reporting date
+Apple Music,2026-04-16,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,BR,29367,EUR,220.9871,,1.08,238.6661,Invalid reporting date
+Apple Music,2026-08-21,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,FR,26957,EUR,179.7696,,1.08,194.1512,Invalid reporting date
+Apple Music,2026-02-19,Priya Nair,Monsoon Drive,INB012600412,Apple Music,IN,23659,USD,174.0734,,1.0,174.0734,Invalid reporting date
+Apple Music,2026-02-24,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,US,18146,USD,137.2918,,1.0,137.2918,Invalid reporting date
+Apple Music,2026-04-11,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,IN,3704,USD,25.0497,,1.0,25.0497,Invalid reporting date
+Apple Music,2026-04-08,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,FR,7264,USD,53.5439,,1.0,53.5439,Invalid reporting date
+Apple Music,2026-10-29,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,GB,20950,EUR,178.3348,,1.08,192.6016,Invalid reporting date
+Apple Music,2026-01-25,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,AU,16545,EUR,99.4853,,1.08,107.4441,Invalid reporting date
+Apple Music,2026-03-07,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,GB,22869,EUR,176.9069,,1.08,191.0595,Invalid reporting date
+Apple Music,2026-08-03,Priya Nair,Monsoon Drive,INB012600412,Apple Music,IN,16718,EUR,144.5133,,1.08,156.0744,Invalid reporting date
+Apple Music,2026-03-10,Priya Nair,Monsoon Drive,INB012600412,Apple Music,DE,9839,EUR,72.4006,,1.08,78.1926,Invalid reporting date
+Apple Music,2026-06-10,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,IN,27825,USD,225.5072,,1.0,225.5072,Invalid reporting date
+Apple Music,2026-03-09,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,DE,22698,EUR,159.7004,,1.08,172.4764,Invalid reporting date
+Apple Music,2026-10-20,Priya Nair,Monsoon Drive,INB012600412,Apple Music,AU,18624,EUR,138.5832,,1.08,149.6699,Invalid reporting date
+Apple Music,2026-02-24,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,US,26686,EUR,161.1384,,1.08,174.0295,Invalid reporting date
+Apple Music,2026-03-24,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,CA,6750,EUR,45.9063,,1.08,49.5788,Invalid reporting date
+Apple Music,2026-04-15,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,US,22829,EUR,190.6923,,1.08,205.9477,Invalid reporting date
+Apple Music,2026-10-15,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,IN,20388,EUR,175.4205,,1.08,189.4541,Invalid reporting date
+Apple Music,2026-07-15,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,AU,22906,EUR,183.0987,,1.08,197.7466,Invalid reporting date
+Apple Music,2026-05-09,Priya Nair,Monsoon Drive,INB012600412,Apple Music,IN,18292,EUR,112.7044,,1.08,121.7208,Invalid reporting date
+Apple Music,2026-04-11,Priya Nair,Monsoon Drive,INB012600412,Apple Music,IN,24943,EUR,193.6863,,1.08,209.1812,Invalid reporting date
+Apple Music,2026-09-21,Maya Lin,Neon Skyline,BAD-ISRC,Apple Music,GB,6326,EUR,56.2219,,1.08,60.7197,Malformed ISRC; Invalid reporting date
+Apple Music,2026-03-24,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,CA,18438,USD,125.2441,,1.0,125.2441,Invalid reporting date
+Apple Music,2026-06-15,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,US,1508,EUR,9.7434,,1.08,10.5229,Invalid reporting date
+Apple Music,2026-06-12,Priya Nair,Monsoon Drive,INB012600412,Apple Music,IN,2588,USD,21.6152,,1.0,21.6152,Invalid reporting date
+Apple Music,2026-07-26,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,GB,13829,EUR,105.5048,,1.08,113.9452,Invalid reporting date
+Apple Music,2026-07-04,Elena Novak,Paper Planes,DEUM72600205,Apple Music,CA,21936,USD,153.4566,,1.0,153.4566,Invalid reporting date
+Apple Music,2026-01-05,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,GB,18593,EUR,157.5025,,1.08,170.1027,Invalid reporting date
+Apple Music,2026-06-14,Elena Novak,Paper Planes,DEUM72600205,Apple Music,AU,1506,USD,12.1198,,1.0,12.1198,Invalid reporting date
+Apple Music,2026-07-11,Devon Brooks,Velvet Rain,BAD-ISRC,Apple Music,BR,1009,EUR,8.8126,,1.08,9.5176,Malformed ISRC; Invalid reporting date
+Apple Music,2026-02-19,Elena Novak,Paper Planes,DEUM72600205,Apple Music,DE,10696,USD,80.6659,,1.0,80.6659,Invalid reporting date
+Apple Music,2026-04-20,Elena Novak,Paper Planes,DEUM72600205,Apple Music,AU,22165,USD,174.8496,,1.0,174.8496,Invalid reporting date
+Apple Music,2026-02-06,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,DE,21386,USD,180.7173,,1.0,180.7173,Invalid reporting date
+Apple Music,2026-01-28,Priya Nair,Monsoon Drive,INB012600412,Apple Music,DE,1441,EUR,9.0244,,1.08,9.7464,Invalid reporting date
+Apple Music,2026-08-19,Elena Novak,Paper Planes,DEUM72600205,Apple Music,AU,8675,EUR,62.6586,,1.08,67.6713,Invalid reporting date
+Apple Music,2026-01-04,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,GB,22262,USD,141.4732,,1.0,141.4732,Invalid reporting date
+Apple Music,2026-02-24,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,CA,11921,EUR,104.7158,,1.08,113.0931,Invalid reporting date
+Apple Music,2026-07-15,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,AU,25276,USD,221.9251,,1.0,221.9251,Invalid reporting date
+Apple Music,2026-10-07,Elena Novak,Paper Planes,DEUM72600205,Apple Music,CA,4668,USD,38.4655,,1.0,38.4655,Invalid reporting date
+Apple Music,2026-10-12,Priya Nair,Monsoon Drive,BAD-ISRC,Apple Music,DE,565,USD,4.3282,,1.0,4.3282,Malformed ISRC; Invalid reporting date
+Apple Music,2026-02-13,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,CA,17801,USD,136.0455,,1.0,136.0455,Invalid reporting date
+Apple Music,2026-09-20,Priya Nair,Monsoon Drive,INB012600412,Apple Music,DE,7138,USD,51.6646,,1.0,51.6646,Invalid reporting date
+Apple Music,2026-10-18,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,US,6567,EUR,41.6602,,1.08,44.993,Invalid reporting date
+Apple Music,2026-05-09,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,GB,9724,USD,77.9384,,1.0,77.9384,Invalid reporting date
+Apple Music,2026-05-01,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,GB,11041,EUR,78.0755,,1.08,84.3215,Invalid reporting date
+Apple Music,2026-06-18,Elena Novak,Paper Planes,DEUM72600205,Apple Music,CA,10613,USD,79.1473,,1.0,79.1473,Invalid reporting date
+Apple Music,2026-08-08,Priya Nair,Monsoon Drive,INB012600412,Apple Music,DE,26666,USD,185.302,,1.0,185.302,Invalid reporting date
+Apple Music,2026-08-12,Elena Novak,Paper Planes,DEUM72600205,Apple Music,CA,23537,EUR,193.4612,,1.08,208.9381,Invalid reporting date
+Apple Music,2026-08-17,Priya Nair,Monsoon Drive,INB012600412,Apple Music,FR,28966,EUR,215.503,,1.08,232.7432,Invalid reporting date
+Apple Music,2026-02-11,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,CA,5959,USD,47.2945,,1.0,47.2945,Invalid reporting date
+Apple Music,2026-02-09,Elena Novak,Paper Planes,DEUM72600205,Apple Music,GB,8825,USD,72.3706,,1.0,72.3706,Invalid reporting date
+Apple Music,2026-07-27,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,IN,26828,USD,207.8009,,1.0,207.8009,Invalid reporting date
+Apple Music,2026-07-07,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,AU,21627,USD,180.0576,,1.0,180.0576,Invalid reporting date
+Apple Music,2026-09-19,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,GB,4587,EUR,33.9168,,1.08,36.6301,Invalid reporting date
+Apple Music,2026-03-26,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,DE,21914,EUR,147.1885,,1.08,158.9636,Invalid reporting date
+Apple Music,2026-07-03,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,US,24314,USD,199.2779,,1.0,199.2779,Invalid reporting date
+Apple Music,2026-04-30,Elena Novak,Paper Planes,DEUM72600205,Apple Music,US,2259,USD,15.3455,,1.0,15.3455,Invalid reporting date
+Apple Music,2026-08-21,Priya Nair,Monsoon Drive,INB012600412,Apple Music,US,12917,USD,95.7023,,1.0,95.7023,Invalid reporting date
+Apple Music,2026-09-24,Priya Nair,Monsoon Drive,INB012600412,Apple Music,CA,3582,EUR,29.0543,,1.08,31.3786,Invalid reporting date
+Apple Music,2026-07-07,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,GB,12542,EUR,99.8472,,1.08,107.835,Invalid reporting date
+Apple Music,2026-06-26,Elena Novak,Paper Planes,DEUM72600205,Apple Music,BR,17120,EUR,123.5641,,1.08,133.4492,Invalid reporting date
+Apple Music,2026-08-14,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,DE,-16644,USD,143.9057,,1.0,143.9057,Invalid reporting date; Non-positive stream count
+Apple Music,2026-03-22,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,FR,7130,USD,45.9936,,1.0,45.9936,Invalid reporting date
+Apple Music,2026-02-28,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,BR,26780,EUR,187.2103,,1.08,202.1871,Invalid reporting date
+Apple Music,2026-01-12,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,IN,21409,USD,181.9785,,1.0,181.9785,Invalid reporting date
+Apple Music,2026-01-21,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,DE,4614,USD,36.3981,,1.0,36.3981,Invalid reporting date
+Apple Music,2026-10-16,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,US,17129,EUR,152.015,,1.08,164.1762,Invalid reporting date
+Apple Music,2026-08-30,Elena Novak,Paper Planes,DEUM72600205,Apple Music,BR,14919,USD,116.6603,,1.0,116.6603,Invalid reporting date
+Apple Music,2026-10-26,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,DE,19888,EUR,127.8428,,1.08,138.0702,Invalid reporting date
+Apple Music,2026-02-05,Priya Nair,Monsoon Drive,INB012600412,Apple Music,IN,15059,EUR,117.3036,,1.08,126.6879,Invalid reporting date
+Apple Music,2026-09-16,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,AU,742,USD,4.9024,,1.0,4.9024,Invalid reporting date
+Apple Music,2026-01-20,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,GB,15793,USD,137.4753,,1.0,137.4753,Invalid reporting date
+Apple Music,2026-01-01,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,AU,29756,EUR,232.407,,1.08,250.9996,Invalid reporting date
+Apple Music,2026-04-28,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,BR,23060,EUR,175.0127,,1.08,189.0137,Invalid reporting date
+Apple Music,2026-09-02,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,IN,14142,USD,90.5321,,1.0,90.5321,Invalid reporting date
+Apple Music,2026-01-04,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,GB,8647,USD,56.7854,,1.0,56.7854,Invalid reporting date
+Apple Music,2026-07-29,Elena Novak,Paper Planes,DEUM72600205,Apple Music,FR,22736,USD,191.2748,,1.0,191.2748,Invalid reporting date
+Apple Music,2026-08-05,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,FR,8762,EUR,75.0459,,1.08,81.0496,Invalid reporting date
+Apple Music,2026-10-10,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,BR,24938,USD,164.8671,,1.0,164.8671,Invalid reporting date
+Apple Music,2026-10-23,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,FR,8515,EUR,76.3414,,1.08,82.4487,Invalid reporting date
+Apple Music,2026-03-24,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,GB,24704,USD,165.2528,,1.0,165.2528,Invalid reporting date
+Apple Music,2026-01-27,Priya Nair,Monsoon Drive,INB012600412,Apple Music,DE,26442,EUR,202.327,,1.08,218.5132,Invalid reporting date
+Apple Music,2026-03-16,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,BR,-26557,EUR,166.5991,,1.08,179.927,Invalid reporting date; Non-positive stream count
+Apple Music,2026-01-20,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,AU,7466,EUR,53.102,,1.08,57.3502,Invalid reporting date
+Apple Music,2026-01-30,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,DE,23517,EUR,209.08,,1.08,225.8064,Invalid reporting date
+Apple Music,2026-09-23,Elena Novak,Paper Planes,BAD-ISRC,Apple Music,CA,28071,USD,223.7442,,1.0,223.7442,Malformed ISRC; Invalid reporting date
+Apple Music,2026-01-19,Elena Novak,Paper Planes,DEUM72600205,Apple Music,FR,20358,USD,132.499,,1.0,132.499,Invalid reporting date
+Apple Music,2026-07-24,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,FR,3045,EUR,27.3759,,1.08,29.566,Invalid reporting date
+Apple Music,2026-02-05,Elena Novak,Paper Planes,DEUM72600205,Apple Music,GB,17165,EUR,103.7813,,1.08,112.0838,Invalid reporting date
+Apple Music,2026-05-22,Priya Nair,Monsoon Drive,INB012600412,Apple Music,IN,11586,USD,102.998,,1.0,102.998,Invalid reporting date
+Apple Music,2026-03-31,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,AU,19038,USD,114.4937,,1.0,114.4937,Invalid reporting date
+Apple Music,2026-09-20,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,CA,11340,EUR,100.2575,,1.08,108.2781,Invalid reporting date
+Apple Music,2026-05-05,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,FR,18653,EUR,138.9814,,1.08,150.0999,Invalid reporting date
+Apple Music,2026-02-04,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,AU,15993,USD,101.5364,,1.0,101.5364,Invalid reporting date
+Apple Music,2026-06-30,Elena Novak,Paper Planes,DEUM72600205,Apple Music,US,26419,EUR,183.5379,,1.08,198.2209,Invalid reporting date
+Apple Music,2026-06-25,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,GB,13272,USD,106.456,,1.0,106.456,Invalid reporting date
+Apple Music,2026-05-18,Priya Nair,Monsoon Drive,INB012600412,Apple Music,DE,7361,USD,63.9152,,1.0,63.9152,Invalid reporting date
+Apple Music,2026-05-16,Elena Novak,Paper Planes,DEUM72600205,Apple Music,IN,7895,USD,64.7886,,1.0,64.7886,Invalid reporting date
+Apple Music,2026-03-21,Elena Novak,Paper Planes,DEUM72600205,Apple Music,GB,27605,USD,216.8591,,1.0,216.8591,Invalid reporting date
+Apple Music,2026-10-05,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,US,20313,EUR,122.2816,,1.08,132.0641,Invalid reporting date
+Apple Music,2026-10-22,Priya Nair,Monsoon Drive,INB012600412,Apple Music,CA,16333,EUR,142.005,,1.08,153.3654,Invalid reporting date
+Apple Music,2026-10-23,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,DE,13237,USD,88.2415,,1.0,88.2415,Invalid reporting date
+Apple Music,2026-01-17,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,FR,15873,EUR,139.9834,,1.08,151.1821,Invalid reporting date
+Apple Music,2026-09-23,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,BR,15181,EUR,135.5591,,1.08,146.4038,Invalid reporting date
+Apple Music,2026-10-25,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,GB,22289,EUR,147.8264,,1.08,159.6525,Invalid reporting date
+Apple Music,2026-05-02,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,CA,6332,EUR,48.4125,,1.08,52.2855,Invalid reporting date
+Apple Music,2026-08-06,Priya Nair,Monsoon Drive,INB012600412,Apple Music,IN,12190,EUR,79.8657,,1.08,86.255,Invalid reporting date
+Apple Music,2026-05-24,Priya Nair,Monsoon Drive,INB012600412,Apple Music,BR,12162,USD,104.1429,,1.0,104.1429,Invalid reporting date
+Apple Music,2026-05-19,Elena Novak,Paper Planes,DEUM72600205,Apple Music,IN,26879,EUR,169.3272,,1.08,182.8734,Invalid reporting date
+Apple Music,2026-03-18,Elena Novak,Paper Planes,DEUM72600205,Apple Music,BR,4979,USD,41.8242,,1.0,41.8242,Invalid reporting date
+Apple Music,2026-09-22,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,FR,4606,EUR,41.3927,,1.08,44.7041,Invalid reporting date
+Apple Music,2026-03-25,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,US,13254,USD,83.4594,,1.0,83.4594,Invalid reporting date
+Apple Music,2026-08-19,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,FR,27691,EUR,218.4705,,1.08,235.9481,Invalid reporting date
+Apple Music,2026-03-04,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,FR,11476,USD,69.5389,,1.0,69.5389,Invalid reporting date
+Apple Music,2026-06-16,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,BR,25769,EUR,176.6162,,1.08,190.7455,Invalid reporting date
+Apple Music,2026-03-16,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,DE,20308,EUR,139.3042,,1.08,150.4485,Invalid reporting date
+Apple Music,2026-02-10,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,DE,28016,EUR,244.3337,,1.08,263.8804,Invalid reporting date
+Apple Music,2026-05-17,Priya Nair,Monsoon Drive,INB012600412,Apple Music,AU,21597,EUR,148.4593,,1.08,160.336,Invalid reporting date
+Apple Music,2026-08-19,Priya Nair,Monsoon Drive,INB012600412,Apple Music,AU,24707,USD,191.7451,,1.0,191.7451,Invalid reporting date
+Apple Music,2026-05-09,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,GB,4297,USD,35.1637,,1.0,35.1637,Invalid reporting date
+Apple Music,2026-08-31,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,US,3331,USD,20.6235,,1.0,20.6235,Invalid reporting date
+Apple Music,2026-03-21,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,GB,3605,EUR,24.4684,,1.08,26.4259,Invalid reporting date
+Apple Music,2026-03-06,Elena Novak,Paper Planes,DEUM72600205,Apple Music,DE,24369,USD,0.0,,1.0,0.0,Invalid reporting date; Zero or negative royalty payout
+Apple Music,2026-09-01,Priya Nair,Monsoon Drive,INB012600412,Apple Music,BR,28392,EUR,248.3112,,1.08,268.1761,Invalid reporting date
+Apple Music,2026-10-30,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,BR,23059,EUR,175.6603,,1.08,189.7131,Invalid reporting date
+Apple Music,2026-10-04,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,IN,29983,USD,211.1254,,1.0,211.1254,Invalid reporting date
+Apple Music,2026-06-05,Priya Nair,Monsoon Drive,INB012600412,Apple Music,US,13707,USD,92.9255,,1.0,92.9255,Invalid reporting date
+Apple Music,2026-10-01,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,US,11468,EUR,78.6738,,1.08,84.9677,Invalid reporting date
+Apple Music,2026-08-09,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,CA,10017,USD,60.3764,,1.0,60.3764,Invalid reporting date
+Apple Music,2026-10-15,Priya Nair,Monsoon Drive,INB012600412,Apple Music,AU,6379,EUR,46.1534,,1.08,49.8457,Invalid reporting date
+Apple Music,2026-05-15,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,GB,27345,EUR,195.1086,,1.08,210.7173,Invalid reporting date
+Apple Music,2026-09-30,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,CA,9528,EUR,75.7035,,1.08,81.7598,Invalid reporting date
+Apple Music,2026-02-26,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,BR,6177,EUR,39.5938,,1.08,42.7613,Invalid reporting date
+Apple Music,2026-03-19,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,US,6353,USD,44.2291,,1.0,44.2291,Invalid reporting date
+Apple Music,2026-08-13,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,US,9444,USD,64.2908,,1.0,64.2908,Invalid reporting date
+Apple Music,2026-08-04,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,CA,16373,EUR,108.9061,,1.08,117.6186,Invalid reporting date
+Apple Music,2026-06-19,Sofia Rossi,Golden Hour,BAD-ISRC,Apple Music,GB,23037,USD,192.9182,,1.0,192.9182,Malformed ISRC; Invalid reporting date
+Apple Music,2026-04-03,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,IN,2539,EUR,19.3715,,1.08,20.9212,Invalid reporting date
+Apple Music,2026-05-08,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,AU,4196,EUR,37.4442,,1.08,40.4397,Invalid reporting date
+Apple Music,2026-02-18,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,IN,6726,EUR,49.6547,,1.08,53.6271,Invalid reporting date
+Apple Music,2026-01-22,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,GB,10786,EUR,69.8483,,1.08,75.4362,Invalid reporting date
+Apple Music,2026-01-27,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,IN,6711,USD,47.5225,,1.0,47.5225,Invalid reporting date
+Apple Music,2026-05-22,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,GB,10833,EUR,65.4877,,1.08,70.7267,Invalid reporting date
+Apple Music,2026-09-01,Aarav Mehta,Midnight Echoes,USAT22600001,Apple Music,DE,1576,EUR,12.2033,,1.08,13.1796,Invalid reporting date
+Apple Music,2026-06-23,Elena Novak,Paper Planes,DEUM72600205,Apple Music,US,5367,USD,40.2512,,1.0,40.2512,Invalid reporting date
+Apple Music,2026-02-24,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,DE,23181,EUR,176.3856,,1.08,190.4964,Invalid reporting date
+Apple Music,2026-04-09,Priya Nair,Monsoon Drive,INB012600412,Apple Music,US,26595,EUR,230.7219,,1.08,249.1797,Invalid reporting date
+Apple Music,2026-09-06,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,BR,8414,EUR,73.1681,,1.08,79.0215,Invalid reporting date
+Apple Music,2026-10-06,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,FR,6418,EUR,49.4193,,1.08,53.3728,Invalid reporting date
+Apple Music,2026-10-11,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,DE,28631,USD,243.1931,,1.0,243.1931,Invalid reporting date
+Apple Music,2026-10-05,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,FR,9888,EUR,0.0,,1.08,0.0,Invalid reporting date; Zero or negative royalty payout
+Apple Music,2026-01-10,Liam O'Connor,Harbor Lights,IEAC12600501,Apple Music,FR,24240,USD,158.9321,,1.0,158.9321,Invalid reporting date
+Apple Music,2026-07-18,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,IN,21770,EUR,193.7854,,1.08,209.2882,Invalid reporting date
+Apple Music,2026-07-29,Carlos Vega,Sunlit Roads,USRC12600119,Apple Music,FR,20288,USD,138.9604,,1.0,138.9604,Invalid reporting date
+Apple Music,2026-03-08,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,DE,1634,USD,13.8981,,1.0,13.8981,Invalid reporting date
+Apple Music,2026-10-20,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,AU,6478,EUR,40.7872,,1.08,44.0502,Invalid reporting date
+Apple Music,2026-02-06,Devon Brooks,Velvet Rain,USAT22600388,Apple Music,US,1808,USD,12.8351,,1.0,12.8351,Invalid reporting date
+Apple Music,2026-02-01,Maya Lin,Neon Skyline,GBAYE2600042,Apple Music,FR,15537,EUR,130.5583,,1.08,141.003,Invalid reporting date
+Apple Music,2026-08-17,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,FR,3084,USD,26.4292,,1.0,26.4292,Duplicate row; Invalid reporting date
+Apple Music,2026-08-03,Priya Nair,Monsoon Drive,INB012600412,Apple Music,IN,16718,EUR,144.5133,,1.08,156.0744,Duplicate row; Invalid reporting date
+Apple Music,2026-05-16,Elena Novak,Paper Planes,DEUM72600205,Apple Music,IN,7895,USD,64.7886,,1.0,64.7886,Duplicate row; Invalid reporting date
+Apple Music,2026-10-20,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,AU,6478,EUR,40.7872,,1.08,44.0502,Duplicate row; Invalid reporting date
+Apple Music,2026-08-09,Sofia Rossi,Golden Hour,ITB002600673,Apple Music,CA,10017,USD,60.3764,,1.0,60.3764,Duplicate row; Invalid reporting date
